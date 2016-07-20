@@ -22,10 +22,9 @@ The goal of this project is to reproduce the grasp localization and manipulation
 
 
 ### Task list
+* Figure out ways to quantify the quality of each grasp attempt.
+* Look for method to deal with situation in which robot approach to object in a very tilted angle close to ground with gripper posed vertically.
+* Make the grasp pose for wide object more accurate.
 
 
 ### Unordered
-* Revisit normal computation for accuracy
-* Revisit efficiency and speed of grasploc
-* Revisit communications between robot and grasploc package
-* Selection strategies and motion planning for grasping grasploc points
