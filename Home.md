@@ -2,7 +2,7 @@
 
 ## Objective
 
-The goal of this project is to reproduce the grasp localization and manipulation work of ten Pas and Platt (2014).
+The goal of this project is to reproduce the grasp localization and manipulation work of ten Pas and Platt (2015).
 
 * Paper: http://arxiv.org/abs/1501.03100
 * Video: https://www.youtube.com/watch?v=Dm64UC3uGVY
