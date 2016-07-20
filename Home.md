@@ -11,7 +11,7 @@ The goal of this project is to reproduce the grasp localization and manipulation
 
 ### July 11th, 2016
 
-* ([Done]()) Finish building a prototype and show all the executable grasp poses in pointcloud
+* ([Done](https://github.com/JiataoFan/Using-Geometry-to-Detect-Grasps-in-3D-Point-Clouds/wiki/July-11th,-2016)) Finish building a prototype and show all the executable grasp poses in pointcloud
 
 ### July 18th, 2016
 
