@@ -15,7 +15,7 @@ The goal of this project is to reproduce the grasp localization and manipulation
 
 ### July 18th, 2016
 
-* ([Done]()) Perform grasping on Fetch with the prototype of Using Geometry to Detect Grasps in 3D Point Cloud, evaluate the performance quality and pinpoint possible problems
+* ([Done](https://github.com/JiataoFan/Using-Geometry-to-Detect-Grasps-in-3D-Point-Clouds/wiki/July-18th,-2016)) Perform grasping on Fetch with the prototype of Using Geometry to Detect Grasps in 3D Point Cloud, evaluate the performance quality and pinpoint possible problems
 
 ### July 25th, 2016
 * Visualize the grasping process with movie making functions of Matlab 
